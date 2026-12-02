@@ -61,7 +61,9 @@ function ProjectEntry({ project, priority }: { project: Project; priority: boole
         <h3 className="text-lg font-semibold">{project.name}</h3>
         <p className="text-muted">{project.summary}</p>
         <p className="mt-2 leading-relaxed text-muted">{project.details}</p>
-        <p className="mt-2 text-sm text-faint">Built with {project.stack.join(', ')}</p>
+        <p className="mt-2 text-sm text-faint">
+          Built with {project.stack.join(', ')}.{project.note && ` ${project.note}`}
+        </p>
       </div>
       <LinkList links={project.links} />
     </article>

@@ -12,6 +12,8 @@ export interface Project {
   summary: string;
   details: string;
   stack: string[];
+  /** Shown after the stack, e.g. the interface language when it is not English. */
+  note?: string;
   image: string;
   imageAlt: string;
   links: Link[];
@@ -52,7 +54,7 @@ export const projects: Project[] = [
     name: 'BudgetLens',
     summary: 'Personal finance from your bank statement.',
     details:
-      'Import your bank export and see where the money goes each month, which bills are still to come and when one arrives higher than usual. Multi-tenant Supabase backend secured with row-level security, a no-signup demo that runs fully in the browser, and integration tests against a real database.',
+      'Import your bank export and see where the money goes each month, which bills are still to come and when one arrives higher than usual. The public site is a no-signup demo that runs fully in the browser, so it never stores anyone’s data. Accounts run on a multi-tenant Supabase backend with row-level security, covered by integration tests against a real database, and switch on with your own Supabase project.',
     stack: ['React', 'TypeScript', 'TanStack Query', 'Supabase', 'Vitest'],
     image: '/projects/budgetlens.webp',
     imageAlt: 'BudgetLens landing page: a raw bank statement line turned into a categorised transaction with an unusual-charge warning',
